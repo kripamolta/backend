@@ -1,0 +1,378 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:controllers\\applicationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260520075810_InterviewFields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260520075810_InterviewFields.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:models\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260520071037_status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260520071037_status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\data\\contextclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:data\\contextclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\models\\statusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:models\\statusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\controllers\\interviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:controllers\\interviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\controllers\\candidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:controllers\\candidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:models\\candidate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\controllers\\signupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:controllers\\signupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\models\\signupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:models\\signupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:models\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\models\\interviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:models\\interviewer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260515122647_Dataadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260515122647_Dataadded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|c:\\users\\kripa\\source\\repos\\admissionportal\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{02E67E6B-19A7-4EB6-A69B-AE720D31572E}|Admissionportal.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "Models\\Login.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Login.cs",
+              "RelativeToolTip": "Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T06:12:21.824Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260520071037_status.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260520071037_status.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260520071037_status.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260520071037_status.cs",
+              "RelativeToolTip": "Migrations\\20260520071037_status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T07:10:37.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Models\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\LoginDto.cs",
+              "RelativeToolTip": "Models\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:04:24.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAABoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:26:34.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Interviewer.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Interviewer.cs",
+              "RelativeDocumentMoniker": "Models\\Interviewer.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Interviewer.cs",
+              "RelativeToolTip": "Models\\Interviewer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T07:15:07.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Application.cs",
+              "RelativeDocumentMoniker": "Models\\Application.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Application.cs",
+              "RelativeToolTip": "Models\\Application.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvy8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:38:37.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApplicationController.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\ApplicationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ApplicationController.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\ApplicationController.cs",
+              "RelativeToolTip": "Controllers\\ApplicationController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAASwB0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:40:27.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260520075810_InterviewFields.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260520075810_InterviewFields.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260520075810_InterviewFields.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260520075810_InterviewFields.cs",
+              "RelativeToolTip": "Migrations\\20260520075810_InterviewFields.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T07:58:10.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContextClass.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Data\\ContextClass.cs",
+              "RelativeDocumentMoniker": "Data\\ContextClass.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Data\\ContextClass.cs",
+              "RelativeToolTip": "Data\\ContextClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T06:48:06.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\StatusDto.cs",
+              "RelativeDocumentMoniker": "Models\\StatusDto.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\StatusDto.cs",
+              "RelativeToolTip": "Models\\StatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:45:42.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Controllers\\CourseController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAEwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T08:42:19.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InterviewsController.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\InterviewsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InterviewsController.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\InterviewsController.cs",
+              "RelativeToolTip": "Controllers\\InterviewsController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T06:52:39.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Candidate.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Candidate.cs",
+              "RelativeDocumentMoniker": "Models\\Candidate.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Candidate.cs",
+              "RelativeToolTip": "Models\\Candidate.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAB8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:35:56.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CandidateController.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\CandidateController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CandidateController.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\CandidateController.cs",
+              "RelativeToolTip": "Controllers\\CandidateController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAEwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T07:33:36.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SignupController.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\SignupController.cs",
+              "RelativeDocumentMoniker": "Controllers\\SignupController.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Controllers\\SignupController.cs",
+              "RelativeToolTip": "Controllers\\SignupController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T10:46:59.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SignupDto.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\SignupDto.cs",
+              "RelativeDocumentMoniker": "Models\\SignupDto.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\SignupDto.cs",
+              "RelativeToolTip": "Models\\SignupDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T10:54:04.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260515122647_Dataadded.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260515122647_Dataadded.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260515122647_Dataadded.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Migrations\\20260515122647_Dataadded.cs",
+              "RelativeToolTip": "Migrations\\20260515122647_Dataadded.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T12:26:47.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T08:34:38.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAADIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T06:39:46.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T06:45:27.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\kripa\\source\\repos\\Admissionportal\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T06:38:47.116Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

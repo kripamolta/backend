@@ -1,0 +1,6 @@
+@Admissionportal_HostAddress = http://localhost:5062
+
+GET {{Admissionportal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
